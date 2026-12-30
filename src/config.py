@@ -1,2 +1,0 @@
-SEED=42
-FEATURES=[]
